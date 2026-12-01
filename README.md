@@ -49,15 +49,15 @@ Suggested Excel layout for your three streams (years 0..20 across): savings per 
 2) **Community**: cash out = product sales + household opex/replacements; cash in = savings. Product sales cancel between 1 and 2, so the combined result excludes them (grants are an outside transfer: show combined NPV with and without grants).
 3) **Household**: price + opex out, savings in; simple and discounted payback = first year the cumulative total stays above zero.
 
-## 4. Analysing the simulation for the lab report (brief)
-1. **Describe the data and the historical behaviour** (Figures 1.1-1.8): annual and monthly rain, El Niño vs normal, tank levels in a wet and a dry year, where the collected water goes, truck water with and without the system, shortage days. Message: in normal years the system saves little; El Niño years deliver most of the benefit and a lot of water spills.
-2. **State the method** (report page "Methodology"): engine, real-year resampling, 4 El Niño years, scenarios. Cite the PISCO dataset and say the El Niño list is hand-picked.
-3. **Justify the El Niño assumption** (Figures 2.1-2.6): base case = historical frequency (4 in 44 years); the 2-7 year rule is the optimistic case because it produces about 2.4 times more El Niño years than the record.
-4. **Report savings** (Figures 3.2-3.7, Tables 2-3): per unit and for all 230 houses, with ranges (10th-90th percentile), for each scenario; the physical limit (spill, tank size); roof-size effect.
-5. **Do the economics in Excel** from `excel_20yr_plan_per_unit.csv` and the `economics_*.csv` files: three streams, NPV at 8%, payback, break-even price for each grant share, cost per litre vs truck water.
-6. **Sensitivity**: re-run with a different JSON for first flush, demand, truck price, tank size, roof classes, number of houses; compare run folders. Check the El Niño frequency separately (it matters most).
-7. **State limitations**: 4 El Niño events, gridded rain data, no climate trend, constant prices, savings = trucks + LPG only (water security shown separately), tanks start empty, weather identical for all houses in a run, roofs in classes.
-8. **Reproducibility**: quote the run id, seed and `run_manifest.json` (parameters, input file checksum, versions).
+## 4. Simulation results
+1. (Figures 1.1-1.8): annual and monthly rain, El Niño vs normal, tank levels in a wet and a dry year, where the collected water goes, truck water with and without the system, shortage days. Message: in normal years the system saves little; El Niño years deliver most of the benefit and a lot of water spills.
+2. (report page "Methodology"): engine, real-year resampling, 4 El Niño years, scenarios. Cite the PISCO dataset and say the El Niño list is hand-picked.
+3. (Figures 2.1-2.6): base case = historical frequency (4 in 44 years); the 2-7 year rule is the optimistic case because it produces about 2.4 times more El Niño years than the record.
+4. (Figures 3.2-3.7, Tables 2-3): per unit and for all 230 houses, with ranges (10th-90th percentile), for each scenario; the physical limit (spill, tank size); roof-size effect.
+5. from `excel_20yr_plan_per_unit.csv` and the `economics_*.csv` files: three streams, NPV at 8%, payback, break-even price for each grant share, cost per litre vs truck water.
+6. re-run with a different JSON for first flush, demand, truck price, tank size, roof classes, number of houses; compare run folders. Check the El Niño frequency separately (it matters most).
+7. 4 El Niño events, gridded rain data, no climate trend, constant prices, savings = trucks + LPG only (water security shown separately), tanks start empty, weather identical for all houses in a run, roofs in classes.
+8. quote the run id, seed and `run_manifest.json` (parameters, input file checksum, versions).
 
 ## 5. Key modelling choices (so you can defend them)
 * Trucks saved = litres of extra truck water avoided / 1,100 L. This is fractional on purpose; the old per-year round-up created artefacts.
