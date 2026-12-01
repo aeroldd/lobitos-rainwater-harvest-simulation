@@ -1,0 +1,109 @@
+{
+  "started": "2026-12-01T02:17:56",
+  "command": "run_all.py --run-id final",
+  "rain_csv": "data/lobitos_rain_data.csv",
+  "rain_md5": "8f17b9d27758413253c97dbca49c2a6c",
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "matplotlib": "3.10.7+dfsg1",
+  "config": {
+    "rain_csv": "data/lobitos_rain_data.csv",
+    "out_root": "outputs",
+    "seed": 2026,
+    "el_nino_rain_years": [
+      1983,
+      1998,
+      2017,
+      2023
+    ],
+    "params": {
+      "coef": 0.8,
+      "first_flush": 0.5,
+      "ncap": 1100.0,
+      "interval": 14,
+      "people": 4,
+      "use_norm": 200.0,
+      "use_cons": 80.0,
+      "trig1": 10.0,
+      "trig3": 20.0,
+      "lag": 3,
+      "truck_price_low": 50.0,
+      "truck_price_high": 70.0,
+      "boil_lpd_low": 2.5,
+      "boil_lpd_high": 3.0,
+      "t_in": 20.0,
+      "eff_low": 0.4,
+      "eff_high": 0.6,
+      "lhv_mj_kg": 45.98,
+      "lpg_price_low": 46.0,
+      "lpg_price_high": 64.0,
+      "reserve_floor": -1.0,
+      "allow_tank_transfer": true
+    },
+    "tank_types": [
+      {
+        "key": "new_3800L",
+        "label": "New 3,800 L tank",
+        "tank_L": 3800.0,
+        "share": 0.3
+      },
+      {
+        "key": "retrofit_1100L",
+        "label": "Retrofit of existing 1,100 L tank",
+        "tank_L": 1100.0,
+        "share": 0.7
+      }
+    ],
+    "roof_default_m2": 60.0,
+    "roof_file": null,
+    "roof_area_col": null,
+    "roof_usable_fraction": 1.0,
+    "roof_min_m2": 10.0,
+    "roof_max_m2": 400.0,
+    "roof_n_classes": 5,
+    "n_houses": 230,
+    "fx_pen_per_usd": 3.42,
+    "sample_plan_el_nino_years": [
+      5,
+      15
+    ],
+    "horizon_years": 20,
+    "n_realisations": 300,
+    "workers": 1,
+    "export_daily_examples": 5,
+    "scenarios": [
+      {
+        "key": "historical_frequency",
+        "title": "Base case: historical El Niño frequency (a wet El Niño year occurs with probability 4/44, about 9%, each year)",
+        "short": "Base case: historical frequency",
+        "kind": "probability",
+        "p_wet": null
+      },
+      {
+        "key": "gap_2_7",
+        "title": "Optimistic case: El Niño returns every 2 to 7 years (gap drawn at random each time)",
+        "short": "Optimistic case: El Niño every 2-7 yrs",
+        "kind": "gap_range",
+        "gap_min": 2,
+        "gap_max": 7
+      },
+      {
+        "key": "fixed_7",
+        "title": "Spreadsheet-style case: El Niño every 7 years, starting in project year 1",
+        "short": "Spreadsheet-style: El Niño every 7 yrs",
+        "kind": "fixed_gap",
+        "gap": 7,
+        "first_year": 1
+      },
+      {
+        "key": "no_el_nino",
+        "title": "Dry worst case: no El Niño at all during the 20 years",
+        "short": "Dry worst case: no El Niño",
+        "kind": "none"
+      }
+    ]
+  },
+  "finished": "2026-12-01T02:19:37",
+  "seconds": 101
+}

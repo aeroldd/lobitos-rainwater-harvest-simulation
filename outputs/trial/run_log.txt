@@ -1,0 +1,18 @@
+Run folder: outputs/trial
+[step 1] 16436 days of rain (1981-01-01 to 2025-12-31); 1 roof class(es); baseline roof 60 m²
+[step 1] wrote historical CSVs and figures to outputs/trial
+   (8s)
+[step 2] 44 real rain-years (4 El Niño, historical frequency 9.1%); 30 realisations x 20 years per scenario
+[step 2]   Base case: historical frequency: 2.27 El Niño years per 20 (share 11.3%)
+[step 2]   Optimistic case: El Niño every 2-7 yrs: 4.33 El Niño years per 20 (share 21.7%)
+[step 2]   Spreadsheet-style: El Niño every 7 yrs: 3.00 El Niño years per 20 (share 15.0%)
+[step 2]   Dry worst case: no El Niño: 0.00 El Niño years per 20 (share 0.0%)
+[step 2] wrote weather CSVs and figures to outputs/trial
+   (13s)
+[step 3] 4 scenarios x 30 realisations x 20 years x 2 units; 1 worker(s)
+[step 3]   done: Base case: historical frequency
+[step 3]   done: Optimistic case: El Niño every 2-7 yrs
+[step 3]   done: Spreadsheet-style: El Niño every 7 yrs
+[step 3]   done: Dry worst case: no El Niño
+[step 3] wrote scenario CSVs, summaries and figures to outputs/trial
+   (28s)

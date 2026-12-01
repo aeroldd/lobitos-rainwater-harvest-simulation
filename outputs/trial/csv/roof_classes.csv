@@ -1,0 +1,2 @@
+roof_class,roof_label,roof_area_m2,weight,n_roofs
+R1,"60 m² (assumed, no roof file)",60.0,1.0,0

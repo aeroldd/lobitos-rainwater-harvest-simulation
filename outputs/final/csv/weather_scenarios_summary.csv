@@ -1,0 +1,6 @@
+scenario,mean_el_nino_years_per_20,share_of_years_el_nino,mean_annual_rain_mm,median_annual_rain_mm,p10_20yr_total_mm,p90_20yr_total_mm
+"Base case: historical El Niño frequency (a wet El Niño year occurs with probability 4/44, about 9%, each year)",1.85,0.09,115.31,41.35,1084.81,3890.08
+Optimistic case: El Niño returns every 2 to 7 years (gap drawn at random each time),4.35,0.22,204.68,52.62,2725.25,5557.56
+"Spreadsheet-style case: El Niño every 7 years, starting in project year 1",3.0,0.15,157.26,48.87,2003.88,4171.19
+Dry worst case: no El Niño at all during the 20 years,0.0,0.0,55.4,38.29,880.71,1352.64
+"Historical record (1982-2025, for comparison)",1.82,0.09,117.98,42.12,,

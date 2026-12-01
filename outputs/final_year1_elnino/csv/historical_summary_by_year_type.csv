@@ -1,0 +1,5 @@
+tank_label,roof_label,roof_area_m2,year_type,n_years,water_collected_L,water_used_from_system_L,water_spilled_L,truck_deliveries_saved,savings_trucks_PEN_low,savings_trucks_PEN_high,savings_heating_PEN_low,savings_heating_PEN_high,savings_total_PEN_low,savings_total_PEN_high,savings_total_PEN_mid,days_short_avoided,rain_mm
+"New 3,800 L tank","60 m² (assumed, no roof file)",60.0,El Niño year,4,32896.82,12175.98,18366.75,6.94,346.84,485.58,62.64,156.59,409.48,642.17,525.82,48.5,744.02
+"New 3,800 L tank","60 m² (assumed, no roof file)",60.0,Normal year,40,1450.73,1419.47,22.27,1.23,61.68,86.35,9.95,24.44,71.63,110.8,91.21,0.68,55.38
+"Retrofit of existing 1,100 L tank","60 m² (assumed, no roof file)",60.0,El Niño year,4,32896.82,9215.27,20818.94,4.32,216.06,302.48,54.72,136.75,270.78,439.23,355.0,48.5,744.02
+"Retrofit of existing 1,100 L tank","60 m² (assumed, no roof file)",60.0,Normal year,40,1450.73,1264.69,116.25,1.1,54.92,76.88,9.52,23.37,64.44,100.25,82.35,0.68,55.38

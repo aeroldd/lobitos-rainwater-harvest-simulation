@@ -1,0 +1,8 @@
+{
+  "roof_file": "data/roofs_lobitos.csv",
+  "roof_usable_fraction": 0.9,
+  "roof_n_classes": 5,
+  "n_houses": 230,
+  "params": {"first_flush": 0.5, "use_norm": 200, "use_cons": 80, "people": 4},
+  "fx_pen_per_usd": 3.42
+}

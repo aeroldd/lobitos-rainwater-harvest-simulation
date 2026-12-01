@@ -1,0 +1,20 @@
+column,unit,meaning
+scenario,,Scenario title (which El Niño rule produced the weather); 'Historical record' for the real years
+realisation,,Monte Carlo run number (0 = the real historical record)
+project_year,,Project year 1..20 (blank for the historical record)
+rain_year_used,,"Real rain-year (Sep-Aug, named by the year it ends) whose daily rain was used for this year"
+el_nino_year,TRUE/FALSE,TRUE if that real rain-year is on the El Niño list in config.py
+tank_type / tank_label,,"New 3,800 L tank or retrofit of the existing 1,100 L tank"
+roof_class / roof_label / roof_area_m2,m²,Roof size class and the usable roof area simulated
+rain_mm,mm,Rain in the rain-year
+water_collected_L,L,"Roof runoff after the first flush, before spilling (what the roof delivers to the tank)"
+water_used_from_system_L,L,Water actually drawn from the rain tank for the household
+water_spilled_L,L,Runoff lost because the tanks were full
+truck_deliveries_saved,"1,100 L orders","Extra truck orders avoided = (truck water needed without system - with system) / 1,100 L. Fractional on purpose (no rounding)"
+truck_water_avoided_L,L,Litres of extra truck water avoided
+savings_trucks_PEN_low / _high,S/,"truck_deliveries_saved x truck price (S/50 low, S/70 high per 1,100 L order)"
+heating_litres_boiled_low / _high,L,Drinking water boiled that came from the rain tank (2.5 / 3.0 L per person per day cap)
+savings_heating_PEN_low / _high,S/,LPG cost avoided by boiling that water (low = efficient stove and cheap LPG; high = the opposite)
+savings_total_PEN_low / _high / _mid,S/,"savings_trucks + savings_heating (mid = average of low and high). Cash only: NO capex, NO opex"
+savings_total_USD_low / _high / _mid,US$,The same totals converted at config.fx_pen_per_usd (default S/3.42 per US$1)
+truck_water_price_PEN_per_L_low / _high,S/ per L,"Benchmark: price per litre of extra truck water, to compare with your system cost per litre"

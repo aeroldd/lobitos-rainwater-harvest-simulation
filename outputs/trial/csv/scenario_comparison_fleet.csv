@@ -1,0 +1,5 @@
+scenario,houses,mean_el_nino_years,fleet_cum20_savings_PEN_mid_p10,fleet_cum20_savings_PEN_mid_median,fleet_cum20_savings_PEN_mid_p90,fleet_cum20_savings_PEN_mid_mean,fleet_cum20_savings_PEN_low_mean,fleet_cum20_savings_PEN_high_mean
+"Base case: historical El Niño frequency (a wet El Niño year occurs with probability 4/44, about 9%, each year)",230,2.0,403348.0,580649.0,729231.0,566139.0,440741.0,691538.0
+Optimistic case: El Niño returns every 2 to 7 years (gap drawn at random each time),230,4.0,578567.0,699501.0,890349.0,724190.0,562618.0,885762.0
+"Spreadsheet-style case: El Niño every 7 years, starting in project year 1",230,3.0,496015.0,618168.0,699637.0,605421.0,470107.0,740735.0
+Dry worst case: no El Niño at all during the 20 years,230,0.0,274108.0,372611.0,499377.0,384561.0,301273.0,467848.0
